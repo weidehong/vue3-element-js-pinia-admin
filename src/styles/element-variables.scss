@@ -1,0 +1,26 @@
+:root {
+  --el-color-white: #fff;
+
+  // base color
+  --blue: #324157;
+  --light-blue: #3a71a8;
+  --red: #c03639;
+  --pink: #e65d6e;
+  --green: #30b08f;
+  --tiffany: #4ab7bd;
+  --yellow: #fec171;
+  --pan-green: #30b08f;
+
+  // sidebar
+  --menu-text: #bfcbd9;
+  --menu-active-text: #409eff;
+  --sub-menu-active-text: #f4f4f5; // https://github.com/ElemeFE/element/issues/12951
+
+  --menu-bg: #304156;
+  --menu-hover: #263445;
+
+  --sub-menu-bg: #1f2d3d;
+  --sub-menu-hover: #001528;
+
+  --side-bar-width: 210px;
+}
